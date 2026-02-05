@@ -1,0 +1,161 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY BACKGROUND */
+body {
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+
+  /* Layered background */
+  background:
+    radial-gradient(circle at 20% 20%, rgba(99,102,241,0.35), transparent 40%),
+    radial-gradient(circle at 80% 30%, rgba(147,51,234,0.35), transparent 40%),
+    linear-gradient(135deg, #0f172a, #1e1b4b);
+}
+
+/* APP WRAPPER */
+.app {
+  width: 100%;
+  max-width: 1000px;
+  position: relative;
+}
+
+/* GLOW EFFECT */
+.app::before {
+  content: "";
+  position: absolute;
+  inset: -30px;
+  background: radial-gradient(circle, rgba(99,102,241,0.25), transparent 60%);
+  filter: blur(40px);
+  z-index: -1;
+}
+
+/* HEADER */
+.header {
+  text-align: center;
+  color: #ffffff;
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  font-size: 2.4rem;
+  margin-bottom: 10px;
+}
+
+.header p {
+  opacity: 0.85;
+  font-size: 1rem;
+}
+
+/* CARD */
+.card {
+  background: rgba(255, 255, 255, 0.96);
+  border-radius: 18px;
+  padding: 25px;
+  margin-bottom: 25px;
+  box-shadow:
+    0 20px 40px rgba(0, 0, 0, 0.25),
+    inset 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+/* CONTROLS */
+.controls {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.control-group {
+  display: flex;
+  flex-direction: column;
+  width: 220px;
+}
+
+label {
+  font-size: 0.9rem;
+  margin-bottom: 6px;
+  color: #444;
+}
+
+select {
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 2px solid #ddd;
+  font-size: 1rem;
+  cursor: pointer;
+  background: #fff;
+  transition: all 0.3s ease;
+}
+
+select:hover {
+  border-color: #6366f1;
+}
+
+select:focus {
+  outline: none;
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.25);
+}
+
+/* TABLE */
+.table-card {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+thead {
+  background: linear-gradient(90deg, #6366f1, #9333ea);
+  color: white;
+}
+
+th, td {
+  padding: 14px;
+}
+
+tbody tr {
+  border-bottom: 1px solid #eee;
+  transition: background 0.2s ease;
+}
+
+tbody tr:hover {
+  background: #f4f6ff;
+}
+
+tbody tr:nth-child(even) {
+  background: #fafafa;
+}
+
+/* EMPTY STATE */
+.empty-state td {
+  padding: 30px;
+  color: #777;
+  font-style: italic;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .controls {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .control-group {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .header h1 {
+    font-size: 2rem;
+  }
+}

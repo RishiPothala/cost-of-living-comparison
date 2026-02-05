@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>City Cost of Living Comparison</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- App Wrapper -->
+  <div class="app">
+
+    <!-- Header -->
+    <header class="header">
+      <h1>🏙️ Cost of Living Comparator</h1>
+      <p>Compare monthly average expenses across cities and make smarter decisions</p>
+    </header>
+
+    <!-- Controls Card -->
+    <section class="card controls">
+      <div class="control-group">
+        <label>City 1</label>
+        <select id="city1">
+          <option value="" disabled selected hidden>Select City</option>
+        </select>
+      </div>
+
+      <div class="control-group">
+        <label>City 2</label>
+        <select id="city2">
+          <option value="" disabled selected hidden>Select City</option>
+        </select>
+      </div>
+    </section>
+
+    <!-- Table Card -->
+    <section class="card table-card">
+      <table id="comparisonTable">
+        <thead>
+          <tr>
+            <th>Category</th>
+            <th id="city1Name">City 1</th>
+            <th id="city2Name">City 2</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="empty-state">
+            <td colspan="3">
+              Select two cities to see the comparison 📊
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+  </div>
+
+  <!-- Scripts -->
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>

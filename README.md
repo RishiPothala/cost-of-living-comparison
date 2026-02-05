@@ -1,38 +1,53 @@
-# 🏙️ Cost of Living Comparison Web App
+# 🌆 Cost of Living Comparator
 
-A beginner-friendly web application that compares the **monthly cost of living between two cities**.  
-Users can select any two cities and instantly view a detailed comparison of expenses along with the **total monthly cost**.
+> A modern web application to **compare the real monthly cost of living between two cities** and make smarter lifestyle decisions.
 
 ---
 
-## ✨ Features
+## 🚀 Overview
 
-- Compare **two different cities** side by side
-- Dropdown-based city selection
-- Categories included:
-  - Rent
-  - Food
-  - Transport
-  - Medical
-  - Utilities
-  - Gym
-  - Entertainment
-  - Hotel stay
-- Automatically calculated **Total Monthly Cost**
-- Clean, modern, and responsive UI
-- Prevents selecting the same city in both dropdowns
-- Beginner-friendly implementation (no frameworks)
+The Cost of Living Comparator allows users to select any **two cities** and instantly compare their **monthly expenses** across multiple categories.  
+The comparison ends with a **Total Monthly Cost**, making it easy to understand which city is more affordable.
+
+Built using **pure HTML, CSS, and JavaScript** with a local data store.
+
+---
+
+## ✨ Key Features
+
+- Side-by-side comparison of two cities
+- Smart dropdowns (same city cannot be selected twice)
+- Expense categories:
+  - 🏠 Rent  
+  - 🍽️ Food  
+  - 🚕 Transport  
+  - 🏥 Medical  
+  - 💡 Utilities  
+  - 🏋️ Gym  
+  - 🎬 Entertainment  
+  - 🏨 Hotel
+- 🔢 Automatic **Total Monthly Cost** calculation
+- Clean, modern, responsive UI
+- Beginner-friendly and easy to extend
 
 ---
 
 ## 🛠️ Tech Stack
 
-- **HTML** – Structure
-- **CSS** – Styling & UI
-- **JavaScript** – Logic & comparison
-- **Local JavaScript Object** – Acts as a database
+- **HTML5** – Structure
+- **CSS3** – Styling & layout
+- **JavaScript (Vanilla)** – Logic & calculations
+- **Local JS Object** – Acts as a database
+- **Git & GitHub** – Version control & collaboration
 
 ---
 
 ## 📂 Project Structure
 
+```text
+COST/
+├── index.html   # Main UI
+├── style.css    # Styling
+├── script.js    # Logic & calculations
+├── data.js      # City cost database
+└── README.md    # Project documentation
